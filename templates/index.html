@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PromptifyX</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="badge">AI PROMPT STUDIO</div>
+
+    <h1>✦ PromptifyX</h1>
+
+    <p class="subtitle">
+        Transform Simple Ideas Into Powerful Prompts
+    </p>
+
+    <label>Enter Your Idea</label>
+
+    <textarea id="idea"
+        placeholder="Example: Mujhe Python seekhni hai">
+    </textarea>
+
+    <label>Select Category</label>
+
+    <select id="category">
+        <option>Education</option>
+        <option>Coding</option>
+        <option>Business</option>
+        <option>Marketing</option>
+        <option>General</option>
+    </select>
+
+    <button onclick="generatePrompt()">
+        ✦ Generate Smart Prompt
+    </button>
+
+    <div class="output-box">
+
+        <h2>Optimized Prompt</h2>
+
+        <pre id="output">Your generated prompt will appear here.</pre>
+
+        <button class="copy-btn" onclick="copyPrompt()">
+            Copy Prompt
+        </button>
+
+    </div>
+
+    <p id="status" role="status"></p>
+
+    <footer>
+        Developed by Team HerTechNova
+        <br>
+        CodeBuild 2.0
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}">
+</script>
+
+</body>
+</html>

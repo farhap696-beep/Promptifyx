@@ -1,0 +1,134 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(
+        circle at top,
+        #30205c,
+        #10152b 60%
+    );
+    color: white;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    background: #171d35;
+    border: 1px solid #8b5cf6;
+    border-radius: 22px;
+    box-shadow: 0 0 35px #8b5cf633;
+}
+
+.badge {
+    text-align: center;
+    color: #22d3ee;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 10px;
+    background: linear-gradient(
+        90deg, #8b5cf6, #22d3ee
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    text-align: center;
+    color: #c4b5fd;
+    margin-bottom: 35px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 10px;
+    font-weight: bold;
+}
+
+textarea, select {
+    width: 100%;
+    padding: 15px;
+    background: #202943;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+textarea:focus, select:focus {
+    outline: 2px solid #22d3ee;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg, #7c3aed, #0891b2
+    );
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.output-box {
+    background: #202943;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 15px;
+    border-left: 4px solid #22d3ee;
+}
+
+h2 {
+    color: #22d3ee;
+    font-size: 22px;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.copy-btn {
+    background: #6d28d9;
+}
+
+#status {
+    color: #22d3ee;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: #a5b4fc;
+    font-size: 14px;
+    margin-top: 30px;
+    line-height: 1.8;
+}
